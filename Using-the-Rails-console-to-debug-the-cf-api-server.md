@@ -70,7 +70,7 @@ This essentially subtracts all the methods from the base `Object` Class leaving 
 
 To view more information about a particular method you can use the `pry` command `show-method`. For example:
 ```ruby
-[12] pry(VCAP::CloudController)> show-method CloudController::DependencyLocator.instance.k8s_api_client.get_route
+show-method CloudController::DependencyLocator.instance.k8s_api_client.get_route
 
 From: /workspace/lib/kubernetes/api_client.rb:58:
 Owner: Kubernetes::ApiClient
