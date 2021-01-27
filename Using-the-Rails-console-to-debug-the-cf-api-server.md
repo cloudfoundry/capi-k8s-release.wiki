@@ -1,6 +1,7 @@
 Sometimes it can be handy to start up an interactive REPL for debugging the current state of the Cloud Controller API. You can do this in cf-for-k8s with `kubectl exec`.
 
-## Start a shell with the `/cnb/lifecycle/launcher` to load required env vars and `PATH`
+## Start a shell
+First we start an interactive shell with the `/cnb/lifecycle/launcher` to load required env vars and `PATH`
 ```bash
 kubectl exec -it -n cf-system cf-api-server-5f454f986b-4gdbx -c cf-api-server -- /cnb/lifecycle/launcher /bin/bash
 ```
